@@ -137,15 +137,6 @@ Designed a responsive user interface using Tailwind CSS.
 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hscode-furious&theme=tokyonight&border=00f7ff&stroke=00f7ff&ring=00f7ff&fire=00f7ff&currStreakLabel=00f7ff" alt="GitHub Streak Stats"/>
 
-<br/><br/>
-
-  <img src="https://github-readme-stats.vercel.app/api?username=hscode-furious&show_icons=true&theme=tokyonight&border_color=00f7ff&title_color=00f7ff&icon_color=00f7ff" alt="GitHub Stats"/>
-
-<br/><br/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hscode-furious&layout=compact&theme=tokyonight&border_color=00f7ff" alt="Top Languages"/>
-
-</div>
 
 <img src="./liner.gif" width="100%" alt="divider"/>
 
