@@ -1,7 +1,5 @@
 <div align="center">
 
-  <img src="./GitHub-Profile-banner.png" alt="Harshit Kumar Soni - Full Stack Developer" width="100%" />
-
   <a href="https://git.io/typing-svg">     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Harshit+Kumar+Soni!;Full+Stack+MERN+Developer+%E2%98%95;C%2B%2B+DSA+Enthusiast+%E2%9A%A1;Building+Real+World+Projects+%F0%9F%9A%80;100%2B+LeetCode+Problems+Solved;Always+Learning+and+Growing+%F0%9F%8C%B1" alt="Typing SVG" />   </a>
 
   <p>     <strong>Full Stack Developer | MERN Stack | C++ DSA Enthusiast</strong>   </p>
@@ -46,7 +44,7 @@
 
 </td>
 <td width="40%" align="center">
-  <img src="./Harshit-kumar-Soni-coding.png" width="100%" alt="Harshit coding at a futuristic desk"/>
+  <img src="./harsh.png" width="100%" alt="Harshit coding at a futuristic desk"/>
 </td>
 </tr>
 </table>
